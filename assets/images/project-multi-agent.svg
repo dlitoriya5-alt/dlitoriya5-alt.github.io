@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B192C"/>
+      <stop offset="100%" stop-color="#132A4A"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#60A5FA" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="220" fill="url(#bg)"/>
+  <rect width="600" height="220" fill="url(#dots)"/>
+  <!-- Arrows between 4 agents -->
+  <g stroke="#3B82F6" stroke-width="2" stroke-linecap="round">
+    <line x1="154" y1="110" x2="180" y2="110"/>
+    <path d="M174 104L180 110L174 116"/>
+    <line x1="286" y1="110" x2="312" y2="110"/>
+    <path d="M306 104L312 110L306 116"/>
+    <line x1="418" y1="110" x2="444" y2="110"/>
+    <path d="M438 104L444 110L438 116"/>
+  </g>
+  <!-- Agent 1: Search -->
+  <rect x="48" y="68" width="104" height="84" rx="10" fill="#0F2342" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1.5"/>
+  <circle cx="100" cy="98" r="11" stroke="#93C5FD" stroke-width="2"/>
+  <line x1="108" y1="106" x2="115" y2="113" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+  <text x="100" y="136" text-anchor="middle" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em">SEARCH</text>
+  <!-- Agent 2: Reader -->
+  <rect x="180" y="68" width="104" height="84" rx="10" fill="#0F2342" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="218" y="84" width="28" height="32" rx="3" stroke="#93C5FD" stroke-width="2"/>
+  <line x1="224" y1="94" x2="240" y2="94" stroke="#93C5FD" stroke-width="1.5"/>
+  <line x1="224" y1="101" x2="240" y2="101" stroke="#93C5FD" stroke-width="1.5"/>
+  <line x1="224" y1="108" x2="234" y2="108" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="232" y="136" text-anchor="middle" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em">READER</text>
+  <!-- Agent 3: Writer -->
+  <rect x="312" y="68" width="104" height="84" rx="10" fill="#17345E" stroke="#3B82F6" stroke-width="1.8"/>
+  <path d="M352 112L371 93L377 99L358 118H352V112Z" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="364" y="136" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em">WRITER</text>
+  <!-- Agent 4: Critic -->
+  <rect x="444" y="68" width="104" height="84" rx="10" fill="#0F2342" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="1.5"/>
+  <path d="M484 102L492 110L509 91" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="496" y="136" text-anchor="middle" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em">CRITIC</text>
+  <!-- Top feedback arc -->
+  <path d="M496 68 C496 34, 364 34, 364 64" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="430" y="34" text-anchor="middle" fill="#93C5FD" font-family="Inter, sans-serif" font-size="8" font-weight="600" letter-spacing="0.08em">REVIEW &amp; SCORE</text>
+</svg>

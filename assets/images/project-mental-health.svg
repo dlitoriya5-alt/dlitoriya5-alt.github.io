@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B192C"/>
+      <stop offset="100%" stop-color="#142B4D"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="60" x2="0" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="220" fill="url(#bg)"/>
+  <!-- Baseline chart grid -->
+  <g stroke="#334155" stroke-opacity="0.5" stroke-width="1">
+    <line x1="68" y1="56" x2="532" y2="56"/>
+    <line x1="68" y1="96" x2="532" y2="96"/>
+    <line x1="68" y1="136" x2="532" y2="136"/>
+    <line x1="68" y1="176" x2="532" y2="176"/>
+  </g>
+  <!-- Classification curve -->
+  <path d="M68 156 C135 154, 170 112, 240 108 C310 104, 345 142, 410 92 C455 58, 495 72, 532 62 L532 176 L68 176 Z" fill="url(#area)"/>
+  <path d="M68 156 C135 154, 170 112, 240 108 C310 104, 345 142, 410 92 C455 58, 495 72, 532 62" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Data feature nodes -->
+  <g>
+    <circle cx="145" cy="142" r="5" fill="#0B192C" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="240" cy="108" r="6" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="332" cy="122" r="5" fill="#0B192C" stroke="#93C5FD" stroke-width="2"/>
+    <circle cx="410" cy="92" r="6" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="492" cy="69" r="5" fill="#0B192C" stroke="#93C5FD" stroke-width="2"/>
+  </g>
+  <!-- Subtle feature vector badge -->
+  <rect x="74" y="28" width="136" height="22" rx="11" fill="#17345E" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <text x="142" y="42.5" text-anchor="middle" fill="#BFDBFE" font-family="Inter, sans-serif" font-size="9" font-weight="600" letter-spacing="0.06em">ML PREDICTION PIPELINE</text>
+  <rect x="418" y="28" width="110" height="22" rx="11" fill="#0F2342" stroke="#64748B" stroke-opacity="0.45"/>
+  <text x="473" y="42.5" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.05em">EDUCATIONAL ML</text>
+</svg>

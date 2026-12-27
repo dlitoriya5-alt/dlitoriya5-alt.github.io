@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dewansh | AI/ML Developer &amp; Data Science</title>
+  <meta name="description" content="Portfolio of Dewansh — Computer Science undergraduate at UIT RGPV, Bhopal, building practical AI, Machine Learning, Data Science, NLP, and multi-agent solutions.">
+  <meta name="author" content="Dewansh">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B192C">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dewansh | AI/ML Developer &amp; Data Science">
+  <meta property="og:description" content="Building intelligent solutions at the intersection of AI, data, and real-world problems. Open to AI/ML and Data Science internships.">
+  <meta property="og:url" content="https://dlitoriya5-alt.github.io/">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Dewansh | AI/ML Developer &amp; Data Science">
+  <meta name="twitter:description" content="AI/ML Developer &amp; Data Science Enthusiast — practical projects in ML, NLP, LLMs, and multi-agent AI workflows.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Typography: Manrope & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Progressive enhancement hook so content stays visible if JS is disabled -->
+  <script>document.documentElement.classList.add("js-enabled");</script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- 1. Sticky Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Dewansh — Home">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span>Dewansh</span>
+        <span class="brand-sub">AI/ML &amp; Data Science</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="desktopNav">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-controls="mobileNav"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="mobile-nav-link is-active" tabindex="-1">Home</a></li>
+      <li><a href="#skills" class="mobile-nav-link" tabindex="-1">Skills</a></li>
+      <li><a href="#projects" class="mobile-nav-link" tabindex="-1">Projects</a></li>
+      <li><a href="#about" class="mobile-nav-link" tabindex="-1">About</a></li>
+      <li><a href="#experience" class="mobile-nav-link" tabindex="-1">Experience</a></li>
+      <li><a href="#contact" class="mobile-nav-link" tabindex="-1">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <!-- 2. Hero / Introduction -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb--one" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb--two" aria-hidden="true"></div>
+      <div class="hero-geo-layer" aria-hidden="true">
+        <div class="geo-ring geo-ring--outer"></div>
+        <div class="geo-ring geo-ring--inner"></div>
+        <div class="geo-cube">
+          <span class="geo-cube-face geo-front"></span>
+          <span class="geo-cube-face geo-back"></span>
+          <span class="geo-cube-face geo-right"></span>
+          <span class="geo-cube-face geo-left"></span>
+          <span class="geo-cube-face geo-top"></span>
+          <span class="geo-cube-face geo-bottom"></span>
+        </div>
+        <div class="geo-prism"></div>
+      </div>
+      <canvas class="neural-canvas" id="neuralCanvas" aria-hidden="true"></canvas>
+      <div class="hero-gradient-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-greeting hero-anim hero-anim-2" id="hero-title">
+            Hi, I'm <span class="hero-name-accent">Dewansh</span>.
+          </h1>
+          <p class="sr-only">AI/ML Developer | Data Science Enthusiast | Generative AI Explorer | Entrepreneurial Builder</p>
+          <p class="hero-supporting hero-anim hero-anim-4">
+            AI/ML Developer | Data Science Enthusiast &mdash; building intelligent solutions at the intersection of AI, data and real-world problems.
+          </p>
+          <p class="hero-intro hero-anim hero-anim-5">
+            I'm a Computer Science undergraduate passionate about Artificial Intelligence, Machine Learning and Data Science. I enjoy transforming ideas into practical technology solutions through experimentation, continuous learning and hands-on development.
+          </p>
+
+          <div class="hero-actions hero-anim hero-anim-6">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline-light">Contact Me</a>
+            <div class="hero-social-row">
+              <a href="https://github.com/dlitoriya5-alt" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light" aria-label="GitHub profile (opens in new tab)">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://www.linkedin.com/in/dewansh-litoriya-36a50839b" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light" aria-label="LinkedIn profile (opens in new tab)">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recruiter 10-Second Snapshot -->
+        <aside class="snapshot-card hero-anim hero-anim-card" aria-label="Candidate snapshot">
+          <div class="snapshot-header">
+            <span class="snapshot-label">Candidate Snapshot</span>
+            <span class="snapshot-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Bhopal, India
+            </span>
+          </div>
+
+          <p class="snapshot-value" style="margin-bottom: 16px;">Open to Internship Opportunities</p>
+
+          <dl class="snapshot-list">
+            <div class="snapshot-item">
+              <dt class="snapshot-key">Education</dt>
+              <dd class="snapshot-value">B.Tech CSE — UIT RGPV, Bhopal (Pursuing)</dd>
+            </div>
+            <div class="snapshot-item">
+              <dt class="snapshot-key">Primary Focus</dt>
+              <dd class="snapshot-value">Machine Learning, NLP, LLMs &amp; AI Agents</dd>
+            </div>
+          </dl>
+
+          <div class="snapshot-footer" aria-label="Core technical keywords">
+            <span class="snapshot-chip">Python</span>
+            <span class="snapshot-chip">ML / NLP</span>
+            <span class="snapshot-chip">GenAI &amp; LLMs</span>
+            <span class="snapshot-chip">RAG</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. Technical Skills -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Technical Capabilities</span>
+          <h2 class="section-title" id="skills-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Core languages, AI/ML domains, and development tools I work with when building data-driven applications and practical prototypes.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Programming and Data -->
+          <article class="skill-card reveal reveal-delay-1">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Programming &amp; Data</h3>
+                <p class="skill-card-desc">Core scripting, data handling &amp; web</p>
+              </div>
+            </div>
+            <ul class="skill-tags" aria-label="Programming and data skills">
+              <li class="skill-tag">Python</li>
+              <li class="skill-tag">NumPy</li>
+              <li class="skill-tag">Pandas</li>
+              <li class="skill-tag">PostgreSQL</li>
+              <li class="skill-tag">HTML</li>
+              <li class="skill-tag">CSS</li>
+              <li class="skill-tag">JavaScript</li>
+            </ul>
+          </article>
+
+          <!-- Category 2: AI and Machine Learning (Primary Highlight) -->
+          <article class="skill-card skill-card--featured reveal reveal-delay-2">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4Z"></path>
+                  <path d="M6 10a4 4 0 0 0-2 3.5V16a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4v-2.5A4 4 0 0 0 18 10"></path>
+                  <circle cx="9.5" cy="14" r="1"></circle>
+                  <circle cx="14.5" cy="14" r="1"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">AI &amp; Machine Learning</h3>
+                <p class="skill-card-desc">Predictive models, NLP &amp; agentic AI</p>
+              </div>
+            </div>
+            <ul class="skill-tags" aria-label="AI and Machine Learning skills">
+              <li class="skill-tag">Artificial Intelligence</li>
+              <li class="skill-tag">Machine Learning</li>
+              <li class="skill-tag">Deep Learning</li>
+              <li class="skill-tag">Natural Language Processing (NLP)</li>
+              <li class="skill-tag">Generative AI</li>
+              <li class="skill-tag">Large Language Models (LLMs)</li>
+              <li class="skill-tag">AI Agents</li>
+              <li class="skill-tag">Retrieval-Augmented Generation (RAG)</li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Frameworks and Development Tools -->
+          <article class="skill-card reveal reveal-delay-3">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <path d="M8 21h8"></path>
+                  <path d="M12 17v4"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card-title">Frameworks &amp; Tools</h3>
+                <p class="skill-card-desc">Workflows, APIs &amp; version control</p>
+              </div>
+            </div>
+            <ul class="skill-tags" aria-label="Frameworks and development tools">
+              <li class="skill-tag">FastAPI</li>
+              <li class="skill-tag">Git</li>
+              <li class="skill-tag">GitHub</li>
+              <li class="skill-tag">API Integration</li>
+              <li class="skill-tag">Data Analysis</li>
+              <li class="skill-tag">Model Development</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Featured Projects -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Selected Work</span>
+          <h2 class="section-title" id="projects-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Hands-on projects across AI agents, machine learning, natural language processing, verification workflows, and full-stack web development.
+          </p>
+        </div>
+
+        <div class="projects-toolbar reveal">
+          <div class="filter-group" role="tablist" aria-label="Filter projects by category" id="projectFilters">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+            <button type="button" class="filter-btn" data-filter="AI/ML" role="tab" aria-selected="false">AI/ML</button>
+            <button type="button" class="filter-btn" data-filter="Data Science" role="tab" aria-selected="false">Data Science</button>
+            <button type="button" class="filter-btn" data-filter="NLP" role="tab" aria-selected="false">NLP</button>
+            <button type="button" class="filter-btn" data-filter="AI Agents" role="tab" aria-selected="false">AI Agents</button>
+            <button type="button" class="filter-btn" data-filter="Web Development" role="tab" aria-selected="false">Web Development</button>
+          </div>
+          <p class="projects-count" id="projectsCount" aria-live="polite">Showing 6 of 6 projects</p>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Rendered dynamically from js/projects.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. About Me -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Profile</span>
+          <h2 class="section-title" id="about-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I am a Computer Science undergraduate at UIT RGPV, Bhopal, with a strong interest in Artificial Intelligence, Machine Learning and Data Science.
+            </p>
+            <p>
+              I enjoy learning emerging technologies and applying them through practical projects. My interests include Python programming, data analysis, predictive modelling, NLP, Generative AI, LLMs and AI-powered applications.
+            </p>
+            <p>
+              Beyond technology, I have developed an interest in entrepreneurship, startups, business development and digital transformation.
+            </p>
+            <p>
+              My involvement in E-Cell RGPV and exposure to a family-run medical retail business have helped me understand communication, coordination and real-world business challenges.
+            </p>
+            <p>
+              I believe in continuous learning, practical problem-solving and building solutions that create value.
+            </p>
+          </div>
+
+          <aside class="about-panel reveal reveal-right reveal-delay-2" aria-label="Career interests and profile details">
+            <h3 class="about-panel-title">Career Interests</h3>
+            <ul class="focus-list">
+              <li class="focus-item">
+                <span class="focus-bullet" aria-hidden="true"></span>
+                <span>AI/ML Internships</span>
+              </li>
+              <li class="focus-item">
+                <span class="focus-bullet" aria-hidden="true"></span>
+                <span>Machine Learning &amp; Data Science</span>
+              </li>
+              <li class="focus-item">
+                <span class="focus-bullet" aria-hidden="true"></span>
+                <span>AI Development &amp; Generative AI</span>
+              </li>
+              <li class="focus-item">
+                <span class="focus-bullet" aria-hidden="true"></span>
+                <span>Collaborative Technology Projects</span>
+              </li>
+            </ul>
+
+            <div class="about-panel-divider" aria-hidden="true"></div>
+
+            <div class="meta-pair">
+              <span class="meta-label">Location</span>
+              <span class="meta-value">Bhopal, Madhya Pradesh, India</span>
+            </div>
+            <div class="meta-pair">
+              <span class="meta-label">Goal</span>
+              <span class="meta-value">Become an AI/ML Engineer building practical, innovative solutions</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Experience & Leadership -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Campus Involvement</span>
+          <h2 class="section-title" id="experience-title">Experience &amp; Leadership</h2>
+          <p class="section-subtitle">
+            Hands-on team coordination, outreach, and startup ecosystem exposure alongside my undergraduate studies.
+          </p>
+        </div>
+
+        <div class="timeline" id="experienceTimeline">
+          <article class="timeline-item reveal reveal-left">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Startup Support Team</h3>
+                  <p class="timeline-org">E-Cell RGPV</p>
+                </div>
+                <span class="timeline-date">2026</span>
+              </div>
+
+              <ul class="check-list">
+                <li>Startup research and identification</li>
+                <li>Founder outreach and communication</li>
+                <li>Startup coordination and internship coordination</li>
+                <li>Student engagement and event promotion</li>
+                <li>Working alongside junior student volunteers</li>
+                <li>Supporting startup-related initiatives</li>
+                <li>Involvement in Imprenditore 5.0</li>
+              </ul>
+
+              <div class="highlight-chips" aria-label="Key competencies demonstrated">
+                <span class="highlight-chip">Communication</span>
+                <span class="highlight-chip">Coordination</span>
+                <span class="highlight-chip">Teamwork</span>
+                <span class="highlight-chip">Leadership</span>
+                <span class="highlight-chip">Responsibility</span>
+                <span class="highlight-chip">Initiative</span>
+                <span class="highlight-chip">Problem-solving</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Education -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title" id="education-title">Education</h2>
+        </div>
+
+        <article class="education-card reveal">
+          <div class="education-left">
+            <div class="edu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="edu-degree">Bachelor of Technology — Computer Science and Engineering</h3>
+              <p class="edu-school">University Institute of Technology (UIT), RGPV</p>
+              <p class="edu-location">Bhopal, Madhya Pradesh, India</p>
+            </div>
+          </div>
+          <span class="edu-status">Currently Pursuing</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- 8. Business Exposure & Entrepreneurship (Secondary Section) -->
+    <section class="section section-alt section-compact" id="business" aria-labelledby="business-title">
+      <div class="container">
+        <div class="section-head section-head-compact reveal">
+          <span class="section-eyebrow">Additional Exposure</span>
+          <h2 class="section-title section-title-sm" id="business-title">Business Exposure &amp; Entrepreneurship</h2>
+          <p class="section-subtitle">
+            Supporting digital initiatives for a family-run retail business has given me practical perspective on customer needs, branding, and real-world digital transformation.
+          </p>
+        </div>
+
+        <div class="business-grid">
+          <!-- Pratibha Medical -->
+          <article class="secondary-card reveal reveal-delay-1">
+            <div class="secondary-card-head">
+              <div>
+                <p class="secondary-kicker">Family-Run Business Support</p>
+                <h3 class="secondary-title">Pratibha Medical</h3>
+              </div>
+              <span class="role-note">Digital &amp; Marketing Support</span>
+            </div>
+            <p class="secondary-text">
+              I support Pratibha Medical through website development, digital presence, branding, social media and marketing activities, gaining hands-on exposure to healthcare retail operations, customer engagement, and business digitization.
+            </p>
+            <ul class="compact-list">
+              <li>Website development</li>
+              <li>Digital presence</li>
+              <li>Branding</li>
+              <li>Healthcare retail exposure</li>
+              <li>Product awareness content</li>
+              <li>Exploring business digitization</li>
+            </ul>
+            <div class="secondary-actions">
+              <a href="https://pratibhamedical.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-sm">
+                <span>Visit Website</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <a href="https://www.instagram.com/pratibha__medical/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-sm">
+                <span>Instagram</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Digital Marketing Exposure -->
+          <article class="secondary-card reveal reveal-delay-2">
+            <div class="secondary-card-head">
+              <div>
+                <p class="secondary-kicker">Applied Marketing</p>
+                <h3 class="secondary-title">Digital Marketing Exposure</h3>
+              </div>
+            </div>
+            <p class="secondary-text">
+              Practical experience supporting online visibility and customer communication for Pratibha Medical through structured content planning and social channels.
+            </p>
+            <ul class="compact-list compact-list--single">
+              <li>Instagram content planning</li>
+              <li>Social media management</li>
+              <li>Brand promotion</li>
+              <li>Educational content creation</li>
+              <li>Audience engagement</li>
+              <li>Website promotion</li>
+            </ul>
+            <div class="secondary-actions">
+              <a href="https://www.instagram.com/pratibha__medical/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-sm">
+                <span>@pratibha__medical</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Entrepreneurship Interests -->
+        <div class="interests-strip reveal">
+          <span class="interests-label">Entrepreneurship Interests</span>
+          <div class="interests-tags">
+            <span class="interest-tag">Technology-Based Startups</span>
+            <span class="interest-tag">Healthcare Technology</span>
+            <span class="interest-tag">AI-Powered Solutions</span>
+            <span class="interest-tag">Business Development</span>
+            <span class="interest-tag">Digital Transformation</span>
+            <span class="interest-tag">Scalable Technology Products</span>
+          </div>
+          <p class="interests-note">
+            Also exploring hyperlocal medicine delivery as a future entrepreneurial area of interest.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Professional Skills (Compact) -->
+    <section class="section section-compact" id="professional-skills" aria-labelledby="pro-skills-title">
+      <div class="container">
+        <div class="section-head section-head-compact reveal">
+          <span class="section-eyebrow">Interpersonal Strengths</span>
+          <h2 class="section-title section-title-sm" id="pro-skills-title">Professional Skills</h2>
+        </div>
+
+        <ul class="soft-skills-wrap reveal-stagger" aria-label="Professional and interpersonal skills">
+          <li class="soft-skill-pill">Communication</li>
+          <li class="soft-skill-pill">Public Speaking</li>
+          <li class="soft-skill-pill">Presentation Skills</li>
+          <li class="soft-skill-pill">Teamwork</li>
+          <li class="soft-skill-pill">Leadership</li>
+          <li class="soft-skill-pill">Problem Solving</li>
+          <li class="soft-skill-pill">Critical Thinking</li>
+          <li class="soft-skill-pill">Creative Thinking</li>
+          <li class="soft-skill-pill">Adaptability</li>
+          <li class="soft-skill-pill">Business Understanding</li>
+          <li class="soft-skill-pill">Research</li>
+          <li class="soft-skill-pill">Collaboration</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 10. Contact Section -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner reveal">
+        <span class="contact-eyebrow">Get In Touch</span>
+        <h2 class="contact-title" id="contact-title">Let's Connect</h2>
+        <p class="contact-lead">
+          Interested in AI/ML internships, Data Science opportunities and collaborative technology projects. Feel free to connect.
+        </p>
+
+        <div class="contact-actions">
+          <a href="mailto:dlitoriya5@gmail.com" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>Send Email</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/dewansh-litoriya-36a50839b" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+            </svg>
+            <span>LinkedIn Profile</span>
+          </a>
+
+          <a href="https://github.com/dlitoriya5-alt" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+            </svg>
+            <span>GitHub Profile</span>
+          </a>
+        </div>
+
+        <div class="contact-email-bar">
+          <span id="emailText">dlitoriya5@gmail.com</span>
+          <button type="button" class="copy-email-btn" id="copyEmailBtn" aria-label="Copy email address">Copy</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear">2026</span> Dewansh &middot; Bhopal, Madhya Pradesh, India</p>
+      <div class="footer-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#home">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="backToTop"
+    aria-label="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"></path>
+      <path d="m5 12 7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/projects.js"></script>
+  <script src="js/project-filters.js"></script>
+  <script src="js/neural-network.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

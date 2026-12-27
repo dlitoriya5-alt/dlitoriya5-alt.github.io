@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B192C"/>
+      <stop offset="100%" stop-color="#112642"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#3B82F6" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="220" fill="url(#bg)"/>
+  <rect width="600" height="220" fill="url(#grid)"/>
+  <!-- Clean clinical-blue ECG-inspired signal line -->
+  <path d="M40 116 H156 L176 92 L196 138 L224 54 L250 162 L272 102 L292 116 H344 L364 98 L384 128 L406 72 L428 144 L448 116 H560" stroke="#60A5FA" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="224" cy="54" r="5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="406" cy="72" r="5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Minimalist badges -->
+  <rect x="48" y="30" width="166" height="22" rx="11" fill="#17345E" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <text x="131" y="44.5" text-anchor="middle" fill="#BFDBFE" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.06em">STRUCTURED DATA · ML</text>
+  <rect x="412" y="168" width="140" height="22" rx="11" fill="#0F2342" stroke="#64748B" stroke-opacity="0.45"/>
+  <text x="482" y="182.5" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.05em">NON-CLINICAL MODEL</text>
+</svg>
